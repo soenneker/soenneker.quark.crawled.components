@@ -252,7 +252,6 @@
     											<div class="line-numbers" style="left:0px;width:42px;">5</div>
     										</div>
     										<div style="top:95px;height:19px;line-height:19px;">
-    											<div class="cldr codicon codicon-folding-expanded" title="Click to collapse the range." style="left:42px;width:26px;"></div>
     											<div class="line-numbers" style="left:0px;width:42px;">6</div>
     										</div>
     										<div style="top:114px;height:19px;line-height:19px;">
@@ -265,7 +264,6 @@
     											<div class="line-numbers" style="left:0px;width:42px;">9</div>
     										</div>
     										<div style="top:171px;height:19px;line-height:19px;">
-    											<div class="cldr codicon codicon-folding-expanded" title="Click to collapse the range." style="left:42px;width:26px;"></div>
     											<div class="line-numbers" style="left:0px;width:42px;">10</div>
     										</div>
     										<div style="top:190px;height:19px;line-height:19px;">
@@ -423,7 +421,7 @@
     										<div class="slider" style="position: absolute; top: 0px; left: 0px; height: 12px; transform: translate3d(0px, 0px, 0px); contain: strict; width: 524px;"></div>
     									</div>
     									<canvas class="decorationsOverviewRuler" aria-hidden="true" width="14" height="267" style="position: absolute; transform: translate3d(0px, 0px, 0px); contain: strict; top: 0px; right: 0px; width: 14px; height: 267px; display: block;"></canvas>
-    									<div role="presentation" aria-hidden="true" class="invisible scrollbar vertical fade" style="position: absolute; width: 14px; height: 267px; right: 0px; top: 0px;">
+    									<div role="presentation" aria-hidden="true" class="visible scrollbar vertical" style="position: absolute; width: 14px; height: 267px; right: 0px; top: 0px;">
     										<div class="slider" style="position: absolute; top: 0px; left: 0px; width: 14px; transform: translate3d(0px, 0px, 0px); contain: strict; height: 144px;"></div>
     									</div>
     								</div>
@@ -617,7 +615,7 @@
     			
     			<!--!-->
     			<div class="group/code-editor relative w-full min-w-0" _bl_314="">
-    				<div class="w-full" data-slot="code-editor" style="position: relative; width: 100%; min-width: 0px; min-height: 120px; height: 115px;" _bl_315="" data-keybinding-context="3" data-mode-id="csharp">
+    				<div class="w-full" data-slot="code-editor" style="position: relative; width: 100%; min-width: 0px; min-height: 120px; height: 115px; --vscode-editorCodeLens-lineHeight: 16px; --vscode-editorCodeLens-fontSize: 12px; --vscode-editorCodeLens-fontFeatureSettings: &quot;liga&quot; off, &quot;calt&quot; off;" _bl_315="" data-keybinding-context="3" data-mode-id="csharp">
     					<div class="monaco-editor no-user-select  showUnused showDeprecated vs" role="code" data-uri="inmemory://model/3" style="width: 606px; height: 120px;">
     						<div data-mprt="3" class="overflow-guard" style="width: 606px; height: 120px;">
     							<div class="native-edit-context" autocorrect="off" autocapitalize="off" autocomplete="off" spellcheck="false" tabindex="0" role="textbox" aria-required="false" aria-multiline="true" aria-autocomplete="none" aria-roledescription="editor" aria-label="Code editor" style="tab-size: 25.207px; text-wrap: nowrap; font-family: Consolas, &quot;Courier New&quot;, monospace; font-weight: normal; font-size: 14px; font-feature-settings: &quot;liga&quot; 0, &quot;calt&quot; 0; font-variation-settings: normal; line-height: 19px; letter-spacing: 0px; top: 0px; left: 68px; height: 19px;"></div>
@@ -712,7 +710,14 @@
     								</div>
     							</div>
     							<div role="presentation" aria-hidden="true" style="width: 606px;"></div>
-    							<div data-mprt="4" class="overlayWidgets" style="width: 606px;"></div>
+    							<div data-mprt="4" class="overlayWidgets" style="width: 606px;">
+    								<div class="sticky-widget" widgetid="editor.contrib.stickyScrollWidget" style="display: none; width: 592px; position: absolute; right: 50%; top: 0px;">
+    									<div class="sticky-widget-line-numbers" role="none" style="width: 68px;"></div>
+    									<div class="sticky-widget-lines-scrollable" style="--vscode-editorStickyScroll-scrollableWidth: 524px;">
+    										<div class="sticky-widget-lines" role="list" style="left: 0px;"></div>
+    									</div>
+    								</div>
+    							</div>
     							<div data-mprt="9" class="minimap slider-mouseover" role="presentation" aria-hidden="true" style="position: absolute; left: 0px; width: 0px; height: 120px;">
     								<div class="minimap-shadow-hidden" style="height: 120px;"></div>
     								<canvas width="0" height="120" style="position: absolute; left: 0px; width: 0px; height: 120px;"></canvas>
